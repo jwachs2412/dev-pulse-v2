@@ -1,0 +1,26 @@
+# Dependencies - thousands of downloaded files, recreated by npm install
+node_modules/
+
+# Environment variables - contain secrets (passwords, API keys)
+.env
+.env.local
+.env.production
+
+# Build output - generated from source code, not source code itself
+dist/
+build/
+
+# OS files - system junk that isn't part of your project
+.DS_Store
+Thumbs.db
+
+# IDE settings - personal editor preferences
+.vscode/settings.json
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
