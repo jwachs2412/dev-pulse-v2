@@ -6,7 +6,7 @@ Track your daily mood, energy, and notes as a developer. Built with React, TypeS
 
 - **Frontend**: React, TypeScript, Vite
 - **Backend**: Node.js, Express, TypeScript
-- **Deployment**: Vercel (Frontend), Render (Backend)
+- **Deployment**: Vercel (Frontend), Railway (Backend)
 
 ## Getting Started
 
